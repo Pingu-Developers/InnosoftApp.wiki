@@ -15,4 +15,5 @@
 
 ## Enlaces de interés:
 - [Repositorio de código](https://github.com/Pingu-Developers/InnosoftApp)
-- [Sistema desplegado](): Disponible próximamente
+- [Repositorio de la API](https://github.com/Pingu-Developers/InnosoftAPI)
+- [Sistema desplegado (APK)](https://github.com/Pingu-Developers/InnosoftApp/releases)
