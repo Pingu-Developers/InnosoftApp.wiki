@@ -104,4 +104,36 @@ El informe contendrá una tabla como la que se muestra a continuación:
 ## ACTA 2021-02
   * Asistentes: Carlos Atienza Carretero, Tomás Galera Barrera, Lucas Pérez Ruiz, Borja Rondán Domínguez y Alejandro Santisteban Corchos
   * Acuerdos tomados:
-    * Acuerdo 2021-02-01: redacción del acuerdo
+    * Acuerdo 2021-02-01: Se ha acordado diseñar una aplicación móvil de Innosoft tanto para IOS como Android utilizando la tecnología React-Native.
+    * Acuerdo 2021-02-02: Se ha acordado replicar la página web existente al menos en sus aspectos más importantes y como funcionalidad añadida diseñar un sistema de chat que permita crear salas para intercambiar información entre los asistentes de las jornadas así como con los ponentes.
+
+## ACTA 2021-03
+  * Asistentes: Carlos Atienza Carretero, Tomás Galera Barrera, Lucas Pérez Ruiz, Borja Rondán Domínguez y Alejandro Santisteban Corchos
+  * Acuerdos tomados:
+    * Acuerdo 2021-03-01: Se ha decidido utilizar GitHub Actions para la integración continua. 
+    * Acuerdo 2021-03-02: Se ha valorado y considerado la posibilidad de integrarnos con otro grupo los cuales estaban realizando un mapa de la ETSII para indicar la ubicación de las distintas aulas donde se realicen las ponencias y así facilitar la llegada a los asistentes y ponentes.
+
+## ACTA 2021-04
+  * Asistentes: Carlos Atienza Carretero, Tomás Galera Barrera, Lucas Pérez Ruiz, Borja Rondán Domínguez y Alejandro Santisteban Corchos
+  * Acuerdos tomados:
+    * Acuerdo 2021-04-01: Se ha acordado la utilización de los servidores de Azure para el despliegue de prueba de la API.
+
+## ACTA 2021-05
+  * Asistentes: Carlos Atienza Carretero, Tomás Galera Barrera, Lucas Pérez Ruiz, Borja Rondán Domínguez y Alejandro Santisteban Corchos
+  * Acuerdos tomados:
+    * Acuerdo 2021-05-01: Tras conocer la decisión de desistimiento por parte del otro grupo sobre la idea del mapa, se ha considerado la posibilidad de en futuras versiones implementar nosotros mismos esta funcionalidad.
+
+## ACTA 2021-06
+  * Asistentes: Carlos Atienza Carretero, Tomás Galera Barrera, Lucas Pérez Ruiz, Borja Rondán Domínguez y Alejandro Santisteban Corchos
+  * Acuerdos tomados:
+    * Acuerdo 2021-06-01: Se ha establecido un sistema de commits que serán tenidos en cuenta más adelante por el propio CI para el changelog de la release automatizada.
+
+## ACTA 2021-07
+  * Asistentes: Carlos Atienza Carretero, Tomás Galera Barrera, Lucas Pérez Ruiz, Borja Rondán Domínguez y Alejandro Santisteban Corchos
+  * Acuerdos tomados:
+    * Acuerdo 2021-07-01: De forma previa a la ejecución del CI, se ha acordado crear una rama release en la que volcar todos los cambios y solucionar posibles conflictos y comprobar el resultado final antes de la ejecución.
+
+## ACTA 2021-08
+  * Asistentes: Carlos Atienza Carretero, Tomás Galera Barrera, Lucas Pérez Ruiz, Borja Rondán Domínguez y Alejandro Santisteban Corchos
+  * Acuerdos tomados:
+    * Acuerdo 2021-08-01: Se ha acordado que las releases contengan las versiones de Android e IOS a modo de "despliegue" para su uso y comprobación.
