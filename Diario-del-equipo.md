@@ -95,9 +95,9 @@ El informe contendrá una tabla como la que se muestra a continuación:
     | Miembro  |  Implicación M1 | Implicación M2 | TOTAL |
     |:---:|:---:|:---:|:---:|
     | [Atienza Carretero, Carlos](https://github.com/carlosatyca)  |  5 | 5 | |
-    | [Galera Barrera, Tomás](https://github.com/tomgalbar)  | 5 | | 5 |
-    | [Pérez Ruiz, Lucas](https://github.com/lucasperezweb)  | 5 | | 5 |
-    | [Rondán Domínguez, Borja](https://github.com/borjar20)  | 5 | | 5 |
+    | [Galera Barrera, Tomás](https://github.com/tomgalbar)  | 5 | 5 | |
+    | [Pérez Ruiz, Lucas](https://github.com/lucasperezweb)  | 5 | 5 | |
+    | [Rondán Domínguez, Borja](https://github.com/borjar20)  | 5 | 5 | |
     | [Santisteban Corchos, Alejandro](https://github.com/alesancor1)  | 5 | 5 | |
     | TOTAL | 25 | 25 | |
 
