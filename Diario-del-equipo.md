@@ -141,4 +141,5 @@ El informe contendrá una tabla como la que se muestra a continuación:
 ## ACTA 2021-09
   * Asistentes: Carlos Atienza Carretero, Tomás Galera Barrera, Lucas Pérez Ruiz, Borja Rondán Domínguez y Alejandro Santisteban Corchos
   * Acuerdos tomados:
-    * Acuerdo 2021-09-01: Se ha acordado una plantilla para crear las incidencias (issues).
+    * Acuerdo 2021-09-01: Se ha acordado una plantilla para crear las incidencias (issues). Esta misma se puede consultar en la raíz del proyecto 
+      (archivo CONTRIBUTING.md)
