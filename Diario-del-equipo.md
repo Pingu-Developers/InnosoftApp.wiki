@@ -126,7 +126,7 @@ El informe contendrá una tabla como la que se muestra a continuación:
 ## ACTA 2021-06
   * Asistentes: Carlos Atienza Carretero, Tomás Galera Barrera, Lucas Pérez Ruiz, Borja Rondán Domínguez y Alejandro Santisteban Corchos
   * Acuerdos tomados:
-    * Acuerdo 2021-06-01: Se ha establecido un sistema de commits que serán tenidos en cuenta más adelante por el propio CI para el changelog de la release automatizada.
+    * Acuerdo 2021-06-01: Se ha establecido un sistema de commits que serán tenidos en cuenta más adelante por el propio CI para el changelog de la release automatizada. El método establecido para realizar commits seguirá el estándar de commits indicado en el README.
 
 ## ACTA 2021-07
   * Asistentes: Carlos Atienza Carretero, Tomás Galera Barrera, Lucas Pérez Ruiz, Borja Rondán Domínguez y Alejandro Santisteban Corchos
@@ -137,3 +137,8 @@ El informe contendrá una tabla como la que se muestra a continuación:
   * Asistentes: Carlos Atienza Carretero, Tomás Galera Barrera, Lucas Pérez Ruiz, Borja Rondán Domínguez y Alejandro Santisteban Corchos
   * Acuerdos tomados:
     * Acuerdo 2021-08-01: Se ha acordado que las releases contengan las versiones de Android e IOS a modo de "despliegue" para su uso y comprobación.
+
+## ACTA 2021-09
+  * Asistentes: Carlos Atienza Carretero, Tomás Galera Barrera, Lucas Pérez Ruiz, Borja Rondán Domínguez y Alejandro Santisteban Corchos
+  * Acuerdos tomados:
+    * Acuerdo 2021-09-01: Se ha acordado una plantilla para crear las incidencias (issues).
