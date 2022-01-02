@@ -92,14 +92,14 @@ se medirá la implicación de cada miembro del grupo. Dicho informe deberá elab
 forma consensuada entre todos los miembros del grupo. Se dispondrá de un total de 25 puntos, que se deberán repartir entre todos los miembros del grupo en base a su esfuerzo. La puntuación mínima de un miembro del grupo será 0. Para el cálculo de la calificación final individual se sumarán los puntos obtenidos por cada persona.
 El informe contendrá una tabla como la que se muestra a continuación:
 
-    | Miembro  |  Implicación M1 | Implicación M2 | TOTAL |
+    | Miembro  |  Implicación M1 | Implicación M2 | Implicación M3 | TOTAL |
     |:---:|:---:|:---:|:---:|
-    | [Atienza Carretero, Carlos](https://github.com/carlosatyca)  |  5 | 5 | |
-    | [Galera Barrera, Tomás](https://github.com/tomgalbar)  | 5 | 5 | |
-    | [Pérez Ruiz, Lucas](https://github.com/lucasperezweb)  | 5 | 5 | |
-    | [Rondán Domínguez, Borja](https://github.com/borjar20)  | 5 | 5 | |
-    | [Santisteban Corchos, Alejandro](https://github.com/alesancor1)  | 5 | 5 | |
-    | TOTAL | 25 | 25 | |
+    | [Atienza Carretero, Carlos](https://github.com/carlosatyca)  |  5 | 5 | 5 |
+    | [Galera Barrera, Tomás](https://github.com/tomgalbar)  | 5 | 5 | | 5 |
+    | [Pérez Ruiz, Lucas](https://github.com/lucasperezweb)  | 5 | 5 | | 5 |
+    | [Rondán Domínguez, Borja](https://github.com/borjar20)  | 5 | 5 | | 5 |
+    | [Santisteban Corchos, Alejandro](https://github.com/alesancor1)  | 5 | 5 | 5 | 
+    | TOTAL | 25 | 25 | 25 |
 
 ## ACTA 2021-02
   * Asistentes: Carlos Atienza Carretero, Tomás Galera Barrera, Lucas Pérez Ruiz, Borja Rondán Domínguez y Alejandro Santisteban Corchos
