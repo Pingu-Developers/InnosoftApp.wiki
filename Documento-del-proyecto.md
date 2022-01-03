@@ -44,7 +44,7 @@ No procede.
 ## Resumen ejecutivo (800 palabras aproximadamente)
 `Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. Se usarán palabras para resumir el proyecto presentado. Contendrá, al menos la siguiente información`
 
-Este proyecto consiste en una aplicación móvil para iOS y Android donde se puede acceder a toda la información relevante sobre las Jornadas Innosoft. La app dispone de un menú lateral desplegable que consta de diversas secciones:
+Este proyecto consiste en una aplicación móvil para iOS y Android donde los usuarios pueden acceder a toda la información relevante sobre las Jornadas Innosoft, obteniendo los datos de su página web (hecha con Wordpress). La app dispone de un menú lateral desplegable que consta de diversas secciones:
 
 - **Inicio**: Esta es la sección principal, en ella se explica la funcionalidad de la aplicación a los usuarios, con una interfaz amigable. Además, en caso de que fuese necesario, los organizadores tienen la posibilidad de modificar esta vista y publicar mensajes de especial importancia.
 
@@ -59,7 +59,15 @@ Este proyecto consiste en una aplicación móvil para iOS y Android donde se pue
 - **Chat**: La aplicación también dispone de un chat, donde los usuarios solo necesitarán introducir un alias, sin necesidad de iniciar sesión. La finalidad de este chat es facilitar a los ponentes la comunicación con el público durante sus ponencias, pudiendo realizar consultas a los oyentes y fomentando el debate. Para llevar a cabo esta tarea, se ha elaborado un sistema de salas donde el usuario, tras introducir su alias, deberá insertar inmediatamente después un código (cedido por el ponente), para conectarse a la sala correspondiente. Además, se dispone de una sala general, donde los usuarios podrán comunicarse entre sí.
 
 ### Descripción del sistema (1.500 palabras aproximadamente)
-se explicará el sistema desarrollado desde un punto de vista funcional y arquitectónico. Se hará una descripción tanto funcional como técnica de sus componentes y su relación con el resto de subsistemas. Habrá una sección que enumere explícitamente cuáles son los cambios que se han desarrollado para el proyecto. 
+`se explicará el sistema desarrollado desde un punto de vista funcional y arquitectónico. Se hará una descripción tanto funcional como técnica de sus componentes y su relación con el resto de subsistemas. Habrá una sección que enumere explícitamente cuáles son los cambios que se han desarrollado para el proyecto. `
+
+La aplicación de Innosoft está construida con React Native, version 0.64.3 y puede ejecutarse tanto en iOS como en Android, obteniendo los datos de la [API de Innosoft](https://github.com/Pingu-Developers/InnosoftAPI). Esta API RESTful expone los datos del backend de la web de Innosoft siguiendo la especificación OpenApi 3.0. El proyecto se ha generado inicialmente utilizando la herramienta oas-generator y el framework Express.js mediante hace llamadas a una API creada con el módulo [oas-generator](https://www.npmjs.com/package/oas-generator)
+
+`// TODO`
+`Hablar de la API Rest`
+`Hablar de los diversos componentes y la estructura de carpetas del proyecto de React`
+`Hablar también del CI?`
+`Sistema de branching?`
 
 ### Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
 Debe dar una visión general del proceso que ha seguido enlazándolo con las herramientas que ha utilizado. Ponga un ejemplo de un cambio que se proponga al sistema y cómo abordaría todo el ciclo hasta tener ese cambio en producción. Los detalles de cómo hacer el cambio vendrán en el apartado correspondiente. 
