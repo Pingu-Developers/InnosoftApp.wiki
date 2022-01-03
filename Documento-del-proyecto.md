@@ -61,7 +61,7 @@ Este proyecto consiste en una aplicación móvil para iOS y Android donde los us
 ### Descripción del sistema (1.500 palabras aproximadamente)
 `se explicará el sistema desarrollado desde un punto de vista funcional y arquitectónico. Se hará una descripción tanto funcional como técnica de sus componentes y su relación con el resto de subsistemas. Habrá una sección que enumere explícitamente cuáles son los cambios que se han desarrollado para el proyecto. `
 
-La aplicación de Innosoft está construida con React Native, version 0.64.3 y puede ejecutarse tanto en iOS como en Android, obteniendo los datos de la [API de Innosoft](https://github.com/Pingu-Developers/InnosoftAPI). Esta API RESTful expone los datos del backend de la web de Innosoft siguiendo la especificación OpenApi 3.0. El proyecto se ha generado inicialmente utilizando la herramienta oas-generator y el framework Express.js mediante hace llamadas a una API creada con el módulo [oas-generator](https://www.npmjs.com/package/oas-generator)
+La aplicación de Innosoft está construida con React Native, version 0.64.3 y puede ejecutarse tanto en iOS como en Android, obteniendo los datos de la [API de Innosoft](https://github.com/Pingu-Developers/InnosoftAPI). Esta API RESTful expone los datos del backend de la web de Innosoft siguiendo la especificación OpenApi 3.0. El proyecto se ha generado inicialmente utilizando la herramienta [oas-generator](https://www.npmjs.com/package/oas-generator) y el framework Express.js. 
 
 `// TODO`
 `Hablar de la API Rest`
