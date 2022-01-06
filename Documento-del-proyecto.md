@@ -109,7 +109,10 @@ Nuestro proyecto ha consistido en el desarrollo de una aplicación móvil que se
 
 1. [Node.js](https://nodejs.org/es/download/). Se ha usado la versión 16.13.0. Es el entorno de tiempo de ejecución JavaScript que se ha usado para ejecutar el código desarrollado. 
 
-2. **Expo + React Native**. Se ha usado la versión 44.0.0 de Expo. Cuyo fin es permitirnos ejecutar localmente la aplicación para así divisar los cambios e implementaciones de manera más rápida y cómoda que se vayan realizando localmente. Hemos usado su CLI y el comando para su instalación es `npm install --global expo-cli`. Por otra parte, se ha usado junto a React Native ya que es una librería JavaScript que nos permite crear aplicaciones compatibles tanto en Android como iOS, en concreto se ha utilizado la versión 0.64.3.
+2. **Expo + React Native**. Se ha usado la versión 44.0.0 de Expo. Cuyo fin es permitirnos ejecutar localmente la aplicación para así divisar los cambios e implementaciones de manera más rápida y cómoda que se vayan realizando localmente. 
+Se ha usado su CLI y el comando para su instalación es `npm install --global expo-cli`.<br /> 
+    Por otra parte, se ha utilizado junto a React Native ya que es una librería JavaScript que nos permite crear aplicaciones compatibles tanto en 
+    Android como iOS, en concreto se ha utilizado la versión 0.64.3.
 
 4. [Visual Studio Code](https://code.visualstudio.com/download). Se ha usado la versión 1.63.2. Se recomienda que para trabajar con el código de la aplicación se utilice este editor de código, dado que a partir de las extensiones que tiene, nos facilita la construcción del código. 
 
