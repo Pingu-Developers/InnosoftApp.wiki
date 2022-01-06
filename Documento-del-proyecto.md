@@ -98,8 +98,35 @@ A continuación, se muestra la estructura de carpetas del código fuente de Reac
 `Hablar también del CI?`
 `Sistema de branching?`
 
-### Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
-Debe dar una visión general del proceso que ha seguido enlazándolo con las herramientas que ha utilizado. Ponga un ejemplo de un cambio que se proponga al sistema y cómo abordaría todo el ciclo hasta tener ese cambio en producción. Los detalles de cómo hacer el cambio vendrán en el apartado correspondiente. 
+### Visión global del proceso de desarrollo
+En este apartado daremos una visión global de las distintas herramientas y procesos que se han seguido durante el desarrollo de todo el proyecto.
+Las herramientas usadas en el proyecto y en que parte del desarrollo han afectado:
+- Para la gestión del versionado se ha usado la herramienta de Github donde pertenecemos a una organización en la que se encuentran los integrantes de los distintos equipos de nuestro grupo. Dentro de esta organización dividimos el trabajo en dos repositorios distintos cada uno encargado de gestionar el versionado de los distintos servicios del sistema explicado anteriormente. El primer repositorio llamado [InnosoftApi](https://github.com/Pingu-Developers/InnosoftApi) donde se encuentra la aplicación Node que engloba la [API REST](https://developer.mozilla.org/es/docs/Glossary/REST), con la cual se obtiene información de las jornadas de la base de datos, y el servicio de [WebSokect](https://developer.mozilla.org/es/docs/Web/API/WebSockets_API), con el que se gestiona las comunicaciones de la aplicación de chat. El segundo repositorio llamado [InnosoftApp](https://github.com/Pingu-Developers/InnosoftApp) contiene los archivos de la aplicación móvil junto con todo el resto de los documentos de gestión del proyecto en su sección de Wiki. En el repositorio principal se ha seguido un flujo de trabajo basado en GitFlow contando con 2 ramas principales _main_ y _develop_, donden se encuentran las últimas versiones estables de producción y desarrollo respectivamente. Además, tendremos las ramas secundarias _feature/featureName_, para la implementación de la nueva funcionalidad, y _release/releaseVersion_, gestionar los conflictos generados de hacer merge de las distintas ramas.
+
+- Para el desarrollo se ha hecho uso de las herramientas de [Visual Studio Code](https://code.visualstudio.com/download) como editor de código. Dado que se ha decidido como lenguaje JavaScript se ha hecho uso del entorno de ejecución [Node.js](https://nodejs.org/es/download/) con la infraestructura web de [Express](https://expressjs.com/es/) para la API y el framework [Expo](https://docs.expo.dev/) para el desarrollo de la aplicación móvil.
+
+- Para el despliegue se ha utilizado [Docker](https://www.docker.com/products/docker-desktop) para la automatización de la infraestructura de la API y las bases de datos. En el caso de la aplicación móvil se ha hecho uso de las propias herramientas de Expo para realizar las builds de los distintos sistemas operativos.
+
+En el apartado especifico del [Entorno de desarrollo](https://github.com/Pingu-Developers/InnosoftApp/wiki/Documento-del-proyecto#entorno-de-desarrollo-800-palabras-aproximadamente) se explicará más específicamente su uso, versiones usadas y como instalarlas correctamente.
+
+En la gestión de un nuevo cambio se seguirán los siguientes pasos para el proceso:
+
+1)	Una vez detectado el problema en la aplicación y siguiendo las instrucciones del [CONTRIBUTING.MD](https://github.com/Pingu-Developers/InnosoftApp/blob/develop/CONTRIBUTING.md) se abrirá una nueva _Issue_ en el repositorio y se asignará al proyecto de GitHub que se encuentra en la organización, quedando localizado en la columna _To Do_ del tablero de este.
+
+2)	En la próxima reunión que se haga, posterior a la creación de una nueva _Issue_, se discutirán entre los miembros del grupo y se asignara a un miembro que haya tenido experiencia en esa funcionalidad o este libre de trabajo en ese momento.
+
+3)	De manera previa a comenzar a desarrollar dicha _Issue_ la persona asignada deberá actualizar su estado en el proyecto, colocándola en la columna _In progress_ y creará su rama correspondiente siguiendo la estrategia de ramificación acordada por el grupo.
+
+4)	Llegados a este punto el miembro se clonará la rama recién creada y realizará las modificaciones pertinentes en la funcionalidad para satisfacer la _Issue_. Estos cambios serán subidos mediante un _commit_ siguiendo las reglas de la especificación de [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/).
+
+5)	De nuevo en GitHub el encargado realizara la _pull request_ de la rama con los nuevos cambios a _develop_ y asignara como reviewer a otro miembro del grupo para que verifique todos los cambios.
+
+6)	Si la persona encargada de la revisión no detecta ningún problema, se aceptarán los cambios y se mergearán los cambios a la rama develop. En caso contrario, se resolverán los problemas en la misma _pull request_ antes de confirmar los cambios.
+
+7)	Por ultimo se cierra la _Issue_ con un comentario explicativo en caso de necesitarse y registrando el _commit_ donde esta ha sido resuelta, haciendo que automáticamente pase a la columna de _Done_ en el proyecto.
+
+Todos los pasos se explicarán nuevamente en detalle, paso por paso, usando el ejemplo de la _Issue_: _["Los usuarios de IOS no pueden volver hacia atrás en la aplicación #32"](https://github.com/Pingu-Developers/InnosoftApp/issues/32)_ en el punto de [Ejercicio de propuesta de cambio](https://github.com/Pingu-Developers/InnosoftApp/wiki/Documento-del-proyecto#ejercicio-de-propuesta-de-cambio).
+
 
 ### Entorno de desarrollo (800 palabras aproximadamente)
 `debe explicar cuál es el entorno de desarrollo que ha usado, cuáles son las versiones usadas y qué pasos hay que seguir para instalar tanto su sistema como los subsistemas relacionados para hacer funcionar el sistema al completo. Si se han usado distintos entornos de desarrollo por parte de distintos miembros del grupo, también debe referenciarlo aquí.`
@@ -109,7 +136,7 @@ Nuestro proyecto ha consistido en el desarrollo de una aplicación móvil que se
 
 1. [Node.js](https://nodejs.org/es/download/). Se ha usado la versión 16.13.0. Es el entorno de tiempo de ejecución JavaScript que se ha usado para ejecutar el código desarrollado. 
 
-2. **Expo + React Native**. Se ha usado la versión 44.0.0 de Expo. Cuyo fin es permitirnos ejecutar localmente la aplicación para así divisar los cambios e implementaciones de manera más rápida y cómoda que se vayan realizando localmente. 
+2. **[Expo](https://docs.expo.dev/)+ React Native**. Se ha usado la versión 44.0.0 de Expo. Cuyo fin es permitirnos ejecutar localmente la aplicación para así divisar los cambios e implementaciones de manera más rápida y cómoda que se vayan realizando localmente. 
 Se ha usado su CLI y el comando para su instalación es `npm install --global expo-cli`.<br /> 
     Por otra parte, se ha utilizado junto a React Native ya que es una librería JavaScript que nos permite crear aplicaciones compatibles tanto en 
     Android como iOS, en concreto se ha utilizado la versión 0.64.3.
