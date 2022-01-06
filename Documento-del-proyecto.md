@@ -65,6 +65,8 @@ El frontend de la app está construido con React Native (version 0.64.3) y puede
 
 El backend de la aplicación consta de una API RESTful que conecta con la base de datos de la web de Wordpress de Innosoft, y ha sido desarrollada con el framework Express.js de Node, siguiendo la especificación OpenApi 3.0. Además, utiliza tecnología WebSocket, destinado principalmente para el chat de la aplicación donde se intercambian mensajes a tiempo real.
 
+Se usará una base de datos MySQL para almacenar los datos de la Web de Innosoft y una base de datos en MongoDB para almacenar las conversaciones del chat.
+
 A continuación se muestra un esquema sobre la arquitectura de la aplicación:
 
 ![Esquema de la arquitectura](https://raw.githubusercontent.com/Pingu-Developers/EGCImagesProject/main/Arquitectura.png)
@@ -89,12 +91,6 @@ A continuación, se muestra la estructura de carpetas del código fuente de Reac
 - MyDrawers: Almacena los componentes relacionados con el menú de la aplicación. Si se desea añadir una nueva sección al menú, se debe configurar aquí.
 
 - views: Aquí se recojen todas las vistas de la App.
-
-`// TODO`
-`Hablar de la API Rest`
-`Hablar de los diversos componentes y la estructura de carpetas del proyecto de React`
-`Hablar también del CI?`
-`Sistema de branching?`
 
 ### Visión global del proceso de desarrollo
 En este apartado daremos una visión global de las distintas herramientas y procesos que se han seguido durante el desarrollo de todo el proyecto.
