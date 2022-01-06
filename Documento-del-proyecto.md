@@ -207,8 +207,8 @@ volumes:
 ```
 
 
-  * Una vez tenemos el siguiente fichero ejecutamos `docker-compose up` para crear y ejecutar el contenedor. Así creamos el contenedor Docker a partir del archivo docker-compose.yaml dado y se tendrá  desplegado el contenedor de manera local.
-  * Ejecutado el contenedor si queremos tener la base de datos poblada, se debe importar la base datos que se encuentra en el proyecto de la [API](https://github.com/Pingu-Developers/InnosoftAPI/) _InnosoftAPI/tests/dbdata/innosoft.sql_ a través del phpMyAdmin.
+  * Una vez tenemos el siguiente fichero ejecutamos `docker-compose up` para crear y ejecutar los contenedores. Así creamos los contenedores Docker a partir del archivo docker-compose.yaml dado y se tendrá  desplegado el contenedor de manera local.
+  * Ejecutado los contenedores si queremos tener la base de datos poblada, se debe importar la base datos que se encuentra en el proyecto de la [API](https://github.com/Pingu-Developers/InnosoftAPI/tree/develop/tests/dbdata) a través del phpMyAdmin.
   * Modificaremos el archivo .env del proyecto de la aplicación móvil así que cambiaremos el valor de las variables **_API_HOST_** y **_API_PORT_** por la IP de nuestro ordenador y por el puerto 5000 respectivamente. También deberemos asegurarnos de crear una variable denominada **_SOCKET_PORT_** y que tome el valor 5001.
 
 3. Descargamos la aplicación Expo Go en nuestro dispositivo móvil [ANDROID](https://play.google.com/store/apps/details?id=host.exp.exponent&hl=es&gl=US) o [iOS](https://apps.apple.com/es/app/expo-go/id982107779).
