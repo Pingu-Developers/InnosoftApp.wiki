@@ -226,19 +226,19 @@ En primer lugar, se llevará a cabo la creación de una incidencia que describa 
 
 Para explicar el proceso, se utilizará una issue creada durante el desarrollo del proyecto:
 
-![IssueCreated](https://lh6.googleusercontent.com/IDbsb10mnjW4e-JWgnrgVwSx4n1qAiOAwQUFGOuBy-I9qbJLDqNmcQt4SG_qPiB5tg0Qq8VOmv0Iv8Se4IKi=w1920-h937-rw)
+![IssueCreated](https://raw.githubusercontent.com/Pingu-Developers/EGCImagesProject/main/propuestaDeCambio/1CreateIssue.png)
 
 Cuando cualquier miembro cree una issue a través del sistema que ofrece el propio repositorio de Github. Debe asegurarse de establecer un título descriptivo y una descripción detallada del cambio que va a solucionar. Además, debe establecer las labels con el tipo de issue y la prioridad de esta tal y como se explica en las plantillas. Por último, el creador de la issue deberá asignarse la issue para que el resto del equipo sepa de quien se está encargando de ella.
 
 Tras la creación quedará visible en la columna ToDo de nuestro tablero Kanban provisto por GitHub, pudiendo así cualquier miembro ver en qué estado se encuentra, así como su contenido.
 
-![tablerokanban](https://lh6.googleusercontent.com/liZ4WoWuTUfEm-ejAYGo4XIk3cHao4t0b7MqWlL4vnMxkykVzKQfwYODq8rf3XbZ64R8oXrLD9nDXvoLAw9F=w1920-h937-rw)
+![tablerokanban](https://raw.githubusercontent.com/Pingu-Developers/EGCImagesProject/main/propuestaDeCambio/2TableroKanban.png)
 
 Posteriormente, y de manera previa a comenzar a desarrollar dicha issue la persona asignada deberá actualizar su estado en el tablero Kaban, colocándola en la columna In progress.
 
 Siguiendo la estrategia de ramificación explicada en apartados anteriores, se deberá crear una rama a partir de develop para trabajar en los cambios que se hayan planteado en la issue. Esta se creará a través de la propia interfaz del repositorio de GitHub:
 
-![BranchCreated](https://lh3.googleusercontent.com/TMaaCWN8wdE2oExKJ3ETbHb1pIyCFDBR2rUrtmoyHxfw2NsafdWUfgErPz0v7Ud8qp0MsXn_tHqTUeztVpih=w1920-h937)
+![BranchCreated](https://raw.githubusercontent.com/Pingu-Developers/EGCImagesProject/main/propuestaDeCambio/3CreateBranch.png)
 
 Una vez realizado este proceso, a través de la terminal se clonará el repositorio utilizando el comando: 
 
@@ -260,13 +260,13 @@ Con todos los pasos anteriores realizados, lo siguiente es abrir la herramienta 
 
 Además para ello también será necesario utilizar la APP “ExpoGo” en el móvil para poder tener una versión local de la APP móvil. De esta forma, se puede tratar de reproducir el error o ir consultando los cambios que se van programando antes de subirlo al repositorio.
 
-![expogoapp](https://lh5.googleusercontent.com/ZiQr4PNZ4cWgV_BtXLOlchFx7vfuL3xjTF4uQxAxicwN-4d3vjaxoWiJW-mJ4EmoH1yhenicLbJq5AmHvhoY=w1920-h937-rw)
+![expogoapp](https://raw.githubusercontent.com/Pingu-Developers/EGCImagesProject/main/propuestaDeCambio/4RunAppExpoGo.png)
 
 Si la issue requiriese de la creación de tests, deberán de crearse de forma previa a la subida a la rama para poder comprobar y solventar cualquier error no tratado o fallo que se haya podido producir. Se introducirá el siguiente comando en la terminal para correr todos los tests:
 
 `npm test`
 
-![testingfeature](https://lh3.googleusercontent.com/CKoHtAeondDdU_wAS9LTGEFnAhO2DuMtPAHrU1KohRBDrOT7DKg1f2NW1Q6RcwkwluaMneTxkgzzKRv8FTig=w1920-h937)
+![testingfeature](https://raw.githubusercontent.com/Pingu-Developers/EGCImagesProject/main/propuestaDeCambio/5FeatureTesting.png)
 
 Finalmente, tras la realización de todo lo anterior, mediante la terminal subiremos los archivos al staging, los comitearemos y subiremos a la rama que creamos antes:
 
@@ -278,13 +278,13 @@ Es importante seguir el estándar definido de los commits, además así el CI po
 
 Una vez subido a la rama, se deberá crear una pull request para mergear desde la rama creada a develop a través de GitHub donde se indique en el título el propósito de esta. Además, es importante dejar asignado a un reviewer (cualquier otro miembro del grupo) para que revise los cambios realizados, así como para verificar que todo funciona bien antes de mergear.
 
-![pullrequestcreated](https://lh4.googleusercontent.com/0n8R2mVlLg02_vKGDnMHgsGesaWN42C5j4V2n2hllGw537idoIG964-E3_sT5tNtMIYl0pXvzgOdnx4219Jc=w1920-h937-rw)
+![pullrequestcreated](https://raw.githubusercontent.com/Pingu-Developers/EGCImagesProject/main/propuestaDeCambio/6CreatePullRequest.png)
 
 Si no hay ningún problema, se aceptarán los cambios y se mergearán los cambios a la rama develop. En caso contrario, se resolverán los problemas en la misma pull request antes de confirmar los cambios.
 
 Para terminar, se deberá modificar la issue y mover a la columna Done, y además escribir un comentario en la issue donde quede registrado el commit que la resolvió, cerrándola al terminar de escribir dicho comentario. Un ejemplo se puede apreciar en la siguiente imagen:
 
-![ResolvedIssue](https://lh4.googleusercontent.com/KED8U2yIRb_EppVU7D1JfHINKkJQBBDpWzBO23t6Ho-doluOERVz2Tzcp1tgkyI907sTSg5Z98LHeKO19YI-=w1920-h937-rw)
+![ResolvedIssue](https://raw.githubusercontent.com/Pingu-Developers/EGCImagesProject/main/propuestaDeCambio/7ResolveIssue.png)
 
 ### Conclusiones y trabajo futuro
 Tras finalizar el trabajo realizado, se ha logrado aprender y comprender un nuevo framework, React Native, para el desarrollo por primera vez de una aplicación móvil. Durante todo el proceso de desarrollo, se realizaron varias investigaciones en Internet para conocer las mejoras formas de trabajo para el desarrollo móvil, así como la utilización de aplicaciones que permitiesen un despliegue local en nuestros propios dispositivos móviles y que nos permitiesen ver de forma dinámica los cambios que íbamos realizando (ExpoGo).
