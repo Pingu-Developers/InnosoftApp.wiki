@@ -152,15 +152,64 @@ Así que, definido el entorno de desarrollo necesario para nuestro proyecto, se 
    * Importamos el proyecto de la aplicación móvil mediante: `git clone https://github.com/Pingu-Developers/InnosoftApp.git`
    * Ejecutamos el siguiente comando en la terminal de Visual: `npm install –legacy-peer-deps`
 
-2. En este paso tendremos dos opciones para desplegar la API o bien de manera local haciendo uso de un contenedor Docker **(2.1)** o bien hacer uso de la dirección del servidor Azure **(2.2)** en la cual se encuentra desplegado el mismo contenedor Docker.
+2. En este paso tendremos que desplegar la API de manera local haciendo uso del siguiente fichero _docker-compose.yml_ para crear el contenedor Docker.
 
-   2.1. Desplegar de manera local la API con Docker.
-    * Importamos la API usada mediante: `git clone https://github.com/Pingu-Developers/InnosoftAPI.git`
-    * Accedemos a la carpeta _/tests_ y ejecutamos el siguiente comando: `docker-compose -f Docker-compose-e2e.yaml up .`
-      Así creamos el contenedor Docker a partir del archivo docker-compse-e2e.yaml y ya tendremos desplegado el contenedor de manera local.
-    * Modificaremos el archivo .env del proyecto de la aplicación móvil así que cambiaremos el valor de las variables **_API_HOST_** y **_API_PORT_** por la IP de nuestro ordenador y por el puerto 5000 respectivamente. También deberemos asegurarnos de crear una variable denominada **_SOCKET_HOST_** y que tome el valor 5001.
+```yaml
+version: '3.1'
 
-   2.2. El proyecto por defecto tiene especificado en el archivo .env la dirección y puerto del servidor Azure así que no será necesario realizar ninguna modificación.
+services:
+  db:
+    container_name: mysql_db
+    image: percona
+    restart: always
+    environment:
+      - MYSQL_ROOT_PASSWORD=innosoft
+    ports:
+      - "3306:3306"
+
+  innoChatDb:
+    container_name: innoChatDb
+    image: mongo
+    volumes:
+      - 'innoChatDb:/data/db'
+    restart: 'unless-stopped'
+    ports:
+      - '27017:27017'
+
+  phpmyadmin:
+    container_name: phpmyadmin
+    image: phpmyadmin
+    restart: 'unless-stopped'
+    ports:
+      - '8080:80'
+    environment:
+      - PMA_ARBITRARY=1
+
+  innoApi:
+    container_name: innoApi
+    image: pingudevelop/innosoft-api:develop
+    restart: 'unless-stopped'
+    ports:
+      - '5000:80'
+      - '5001:5001'
+    environment:
+        - DB_HOST=mysql_db
+        - DB_PORT=3306
+        - DB_USER=root
+        - DB_PASSWORD=innosoft
+        - DB_NAME=innosoft
+        - MONGO_HOST=innoChatDb
+        - MONGO_PORT=27017
+        - MONGO_DBNAME=innoChat
+        - SOCKET_PORT=5001
+volumes:
+  innoChatDb: null
+```
+
+
+  * Una vez tenemos el siguiente fichero ejecutamos `docker-compose up` para crear y ejecutar el contenedor. Así creamos el contenedor Docker a partir del archivo docker-compose.yaml dado y se tendrá  desplegado el contenedor de manera local.
+  * Ejecutado el contenedor si queremos tener la base de datos poblada, se debe importar la base datos que se encuentra en el proyecto de la [API](https://github.com/Pingu-Developers/InnosoftAPI/) _InnosoftAPI/tests/dbdata/innosoft.sql_ a través del phpMyAdmin.
+  * Modificaremos el archivo .env del proyecto de la aplicación móvil así que cambiaremos el valor de las variables **_API_HOST_** y **_API_PORT_** por la IP de nuestro ordenador y por el puerto 5000 respectivamente. También deberemos asegurarnos de crear una variable denominada **_SOCKET_PORT_** y que tome el valor 5001.
 
 3. Descargamos la aplicación Expo Go en nuestro dispositivo móvil [ANDROID](https://play.google.com/store/apps/details?id=host.exp.exponent&hl=es&gl=US) o [iOS](https://apps.apple.com/es/app/expo-go/id982107779).
 
