@@ -65,7 +65,7 @@ El frontend de la app está construido con React Native (version 0.64.3) y puede
 
 El backend de la aplicación consta de una API RESTful que conecta con la base de datos de la web de Wordpress de Innosoft, y ha sido desarrollada con el framework Express.js de Node, siguiendo la especificación OpenApi 3.0. Además, utiliza tecnología WebSocket, destinado principalmente para el chat de la aplicación donde se intercambian mensajes a tiempo real.
 
-Se usará una base de datos MySQL para almacenar los datos de la Web de Innosoft y una base de datos en MongoDB para almacenar las conversaciones del chat.
+Se utiliza una base de datos MySQL para almacenar los datos de la Web de Innosoft y una base de datos en MongoDB para almacenar las conversaciones del chat.
 
 A continuación se muestra un esquema sobre la arquitectura de la aplicación:
 
