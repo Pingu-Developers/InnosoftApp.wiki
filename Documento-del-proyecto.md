@@ -158,7 +158,7 @@ Así que, definido el entorno de desarrollo necesario para nuestro proyecto, se 
     * Importamos la API usada mediante: `git clone https://github.com/Pingu-Developers/InnosoftAPI.git`
     * Accedemos a la carpeta _/tests_ y ejecutamos el siguiente comando: `docker-compose -f Docker-compose-e2e.yaml up .`
       Así creamos el contenedor Docker a partir del archivo docker-compse-e2e.yaml y ya tendremos desplegado el contenedor de manera local.
-    * Modificaremos el archivo .env del proyecto de la aplicación móvil así que cambiaremos el valor de las variables **_API_HOST_** y **_API_PORT_** por la IP de nuestro ordenador y por el puerto 5000 respectivamente.
+    * Modificaremos el archivo .env del proyecto de la aplicación móvil así que cambiaremos el valor de las variables **_API_HOST_** y **_API_PORT_** por la IP de nuestro ordenador y por el puerto 5000 respectivamente. También deberemos asegurarnos de crear una variable denominada **_SOCKET_HOST_** y que tome el valor 5001.
 
    2.2. El proyecto por defecto tiene especificado en el archivo .env la dirección y puerto del servidor Azure así que no será necesario realizar ninguna modificación.
 
@@ -171,7 +171,82 @@ Así que, definido el entorno de desarrollo necesario para nuestro proyecto, se 
    nuestro dispositivo.
 
 ### Ejercicio de propuesta de cambio
-se presentará un ejercicio con una propuesta concreta de cambio en la que a partir de un cambio que se requiera, se expliquen paso por paso (incluyendo comandos y uso de herramientas) lo que hay que hacer para realizar dicho cambio. Debe ser un ejercicio ilustrativo de todo el proceso de evolución y gestión de la configuración del proyecto. 
+Para cualquier propuesta de cambio, cualquier miembro del equipo deberá seguir siempre el siguiente proceso:
+
+En primer lugar, se llevará a cabo la creación de una incidencia que describa el problema o cambio propuesto siguiendo la plantilla de issues que se puede encontrar en la raíz del proyecto (archivo CONTRIBUTING.MD).
+
+Para explicar el proceso, se utilizará una issue creada durante el desarrollo del proyecto:
+
+![IssueCreated](https://lh6.googleusercontent.com/IDbsb10mnjW4e-JWgnrgVwSx4n1qAiOAwQUFGOuBy-I9qbJLDqNmcQt4SG_qPiB5tg0Qq8VOmv0Iv8Se4IKi=w1920-h937-rw)
+
+Cuando cualquier miembro cree una issue a través del sistema que ofrece el propio repositorio de Github. Debe asegurarse de establecer un título descriptivo y una descripción detallada del cambio que va a solucionar. Además, debe establecer las labels con el tipo de issue y la prioridad de esta tal y como se explica en las plantillas. Por último, el creador de la issue deberá asignarse la issue para que el resto del equipo sepa de quien se está encargando de ella.
+
+Tras la creación quedará visible en la columna ToDo de nuestro tablero Kanban provisto por GitHub, pudiendo así cualquier miembro ver en qué estado se encuentra, así como su contenido.
+
+![tablerokanban](https://lh6.googleusercontent.com/liZ4WoWuTUfEm-ejAYGo4XIk3cHao4t0b7MqWlL4vnMxkykVzKQfwYODq8rf3XbZ64R8oXrLD9nDXvoLAw9F=w1920-h937-rw)
+
+Posteriormente, y de manera previa a comenzar a desarrollar dicha issue la persona asignada deberá actualizar su estado en el tablero Kaban, colocándola en la columna In progress.
+
+Siguiendo la estrategia de ramificación explicada en apartados anteriores, se deberá crear una rama a partir de develop para trabajar en los cambios que se hayan planteado en la issue. Esta se creará a través de la propia interfaz del repositorio de GitHub:
+
+![BranchCreated](https://lh3.googleusercontent.com/TMaaCWN8wdE2oExKJ3ETbHb1pIyCFDBR2rUrtmoyHxfw2NsafdWUfgErPz0v7Ud8qp0MsXn_tHqTUeztVpih=w1920-h937)
+
+Una vez realizado este proceso, a través de la terminal se clonará el repositorio utilizando el comando: 
+
+`git clone https://github.com/Pingu-Developers/InnosoftApp.git`
+
+Si ya se tuviese una versión anterior, se podría optar por borrarla si no es necesaria y clonarse de nuevo el repositorio o bien en la versión en la que nos encontremos utilizar el comando: 
+
+`git fetch`
+
+De esta forma se actualizará y descargará la nueva rama creada.
+
+Tras cualquiera de los pasos anteriores, mediante la terminal nos situaremos en la rama recién creada mediante el comando:
+
+`git checkout feature/SwipeBack`
+
+Con todos los pasos anteriores realizados, lo siguiente es abrir la herramienta Visual Studio Code y comenzar a desarrollar e implementar los nuevos cambios propuestos. De manera previa, se deberá desplegar en local la aplicación mediante la utilización del comando: 
+
+`npm run start`
+
+Además para ello también será necesario utilizar la APP “ExpoGo” en el móvil para poder tener una versión local de la APP móvil. De esta forma, se puede tratar de reproducir el error o ir consultando los cambios que se van programando antes de subirlo al repositorio.
+
+![expogoapp](https://lh5.googleusercontent.com/ZiQr4PNZ4cWgV_BtXLOlchFx7vfuL3xjTF4uQxAxicwN-4d3vjaxoWiJW-mJ4EmoH1yhenicLbJq5AmHvhoY=w1920-h937-rw)
+
+Si la issue requiriese de la creación de tests, deberán de crearse de forma previa a la subida a la rama para poder comprobar y solventar cualquier error no tratado o fallo que se haya podido producir. Se introducirá el siguiente comando en la terminal para correr todos los tests:
+
+`npm test`
+
+![testingfeature](https://lh4.googleusercontent.com/MLigL03hlc5QeJURNoPjeaVXNf_u0n1aXQK1WIgja78dQMrU7F4nB4R_zalZLMlfZXRl-0J7w4X_6WZ_bMDo=w1920-h937)
+
+Finalmente, tras la realización de todo lo anterior, mediante la terminal subiremos los archivos al staging, los comitearemos y subiremos a la rama que creamos antes:
+
+`git commit -am “feat:SwipeBack Button implemente”`
+
+`git push origin feature/SwipeBack`
+
+Es importante seguir el estándar definido de los commits, además así el CI podrá incluirlo en el Changelog que autogenera en cada release.
+
+Una vez subido a la rama, se deberá crear una pull request para mergear desde la rama creada a develop a través de GitHub donde se indique en el título el propósito de esta. Además, es importante dejar asignado a un reviewer (cualquier otro miembro del grupo) para que revise los cambios realizados, así como para verificar que todo funciona bien antes de mergear.
+
+![pullrequestcreated](https://lh4.googleusercontent.com/0n8R2mVlLg02_vKGDnMHgsGesaWN42C5j4V2n2hllGw537idoIG964-E3_sT5tNtMIYl0pXvzgOdnx4219Jc=w1920-h937-rw)
+
+Si no hay ningún problema, se aceptarán los cambios y se mergearán los cambios a la rama develop. En caso contrario, se resolverán los problemas en la misma pull request antes de confirmar los cambios.
+
+Para terminar, se deberá modificar la issue y mover a la columna Done, y además escribir un comentario en la issue donde quede registrado el commit que la resolvió, cerrándola al terminar de escribir dicho comentario. Un ejemplo se puede apreciar en la siguiente imagen:
+
+![ResolvedIssue](https://lh4.googleusercontent.com/KED8U2yIRb_EppVU7D1JfHINKkJQBBDpWzBO23t6Ho-doluOERVz2Tzcp1tgkyI907sTSg5Z98LHeKO19YI-=w1920-h937-rw)
 
 ### Conclusiones y trabajo futuro
-se enunciarán algunas conclusiones y se presentará un apartado sobre las mejoras que se proponen para el futuro (curso siguiente) y que no han sido desarrolladas en el sistema que se entrega
+Tras finalizar el trabajo realizado, se ha logrado aprender y comprender un nuevo framework, React Native, para el desarrollo por primera vez de una aplicación móvil. Durante todo el proceso de desarrollo, se realizaron varias investigaciones en Internet para conocer las mejoras formas de trabajo para el desarrollo móvil, así como la utilización de aplicaciones que permitiesen un despliegue local en nuestros propios dispositivos móviles y que nos permitiesen ver de forma dinámica los cambios que íbamos realizando (ExpoGo).
+
+Además, se han trabajado con diversas tecnologías como Docker, Vagrant, GitHub Actions… las cuales nos han permitido alcanzar un resultado mucho mejor. Dado que conocer y aprender estas tecnologías punteras nos ha permitido obtener una mejor formación como Ingenieros del Software. En concreto Docker, nos ha permitido aislar y automatizar el despliegue de la API, de manera que de forma rápida teníamos todo lo necesario para trabajar con los datos de la base de datos de Innosoft. Por otra parte, mediante GitHub Actions hemos podido automatizar nuestro sistema de integración y despliegue continuo, ya que en cada push a la rama develop se buildeaba la aplicación para cada sistema operativo móvil y se realizaba la release con las mejoras implementadas.
+
+Como posibles mejoras de la aplicación móvil, se podrían añadir nuevos apartados que contengan información que aparezca en la web pero que no aparezca actualmente en la app móvil (lo cual podría suponer también realizar modificaciones en la API implementada para así poder consumir dicha información).
+
+Otra posible mejora, sería dotar al Chat móvil de más funciones, como pueden ser: 
+* Crear salas especificas para cada ponencia o taller de innosoft, de manera que sea independiente del chat general y los asistentes pueden comunicarse de manera más fluida mediante esa sala concreta.
+* Establecer un sistema de login que permita la creación de un usuario, de modo que cada persona que utilice el chat pueda modificar su perfil, como por ejemplo modificar su foto de perfil, modificar su nombre…
+* Mejorar la apariencia de la sala del chat, como por ejemplo que cuando una misma persona mande varios mensajes aparezcan en el mismo bocadillo y no en varios separados, también se podría añadir que se pudieran mandar imágenes, vídeos o notas de audio.
+
+Así que, de manera general, la asignatura nos ha resultado de gran interés debido a que se nos ha formado en tecnologías que usan hoy en día en concreto para CI/CD como las mencionadas anteriormente. Con respecto al trabajo en grupo, ha sido excelente dado que nos conocíamos previamente y esto ha ayudado a tener una clara y correcta comunicación y resolución de los problemas que han aparecido, conduciendo todo esto al desarrollo con éxito del proyecto. Por último, cabe destacar que el hecho de poder realizar un proyecto que pueda aportar para futuras jornadas Innosoft también nos resulta satisfactorio como alumnos de la asignatura, dado que con esta aplicación pretendemos ayudar a que las personas que asistan o pretendan asistir puedan acceder a la información sobre las jornadas de manera sencilla y rápida, además de poder comunicarse con el chat desarrollado
