@@ -61,7 +61,36 @@ Este proyecto consiste en una aplicación móvil para iOS y Android donde los us
 ### Descripción del sistema (1.500 palabras aproximadamente)
 `se explicará el sistema desarrollado desde un punto de vista funcional y arquitectónico. Se hará una descripción tanto funcional como técnica de sus componentes y su relación con el resto de subsistemas. Habrá una sección que enumere explícitamente cuáles son los cambios que se han desarrollado para el proyecto. `
 
-La aplicación de Innosoft está construida con React Native, version 0.64.3 y puede ejecutarse tanto en iOS como en Android, obteniendo los datos de la [API de Innosoft](https://github.com/Pingu-Developers/InnosoftAPI). Esta API RESTful expone los datos del backend de la web de Innosoft siguiendo la especificación OpenApi 3.0. El proyecto se ha generado inicialmente utilizando la herramienta [oas-generator](https://www.npmjs.com/package/oas-generator) y el framework Express.js. 
+La aplicación de Innosoft tiene como finalidad enriquecer la experiencia de los asistentes a las Jornadas, facilitando su acceso a la información sobre las estas.
+
+El frontend de la app está construido con React Native (version 0.64.3) y puede ejecutarse tanto en iOS como en Android.
+
+El backend de la aplicación consta de una API RESTful que conecta con la base de datos de la web de Wordpress de Innosoft, y ha sido desarrollada con el framework Express.js de Node, siguiendo la especificación OpenApi 3.0. Además, utiliza tecnología WebSocket, destinado principalmente para el chat de la aplicación donde se intercambian mensajes a tiempo real.
+
+A continuación se muestra un esquema sobre la arquitectura de la aplicación:
+
+![](https://westeurope1-mediap.svc.ms/transform/thumbnail?provider=spo&inputFormat=png&cs=fFNQTw&docid=https%3A%2F%2Fuses0.sharepoint.com%3A443%2F_api%2Fv2.0%2Fdrives%2Fb!RHqBiiXkqEKKMQ9hzfQhwJdUjJhQxcNIpg_AoKxZkIVHyhw2gbVHQYJf7K8I2BJO%2Fitems%2F01HXNCTNGOKZLY7QMSEJDYCSTRVRN6CXYN%3Fversion%3DPublished&access_token=eyJ0eXAiOiJKV1QiLCJhbGciOiJub25lIn0.eyJhdWQiOiIwMDAwMDAwMy0wMDAwLTBmZjEtY2UwMC0wMDAwMDAwMDAwMDAvdXNlczAuc2hhcmVwb2ludC5jb21AZWY0YTY4NGUtODFiNS00OTFjLWE5OGUtYzdiMzFiZTZjNDY5IiwiaXNzIjoiMDAwMDAwMDMtMDAwMC0wZmYxLWNlMDAtMDAwMDAwMDAwMDAwIiwibmJmIjoiMTY0MTQ5MjAwMCIsImV4cCI6IjE2NDE1MTM2MDAiLCJlbmRwb2ludHVybCI6IjZkaTdUWHpyZWI3Z2F6U0swK2puSFZrdEF6Tk5XMlBraWlTNEFHL3BhRnM9IiwiZW5kcG9pbnR1cmxMZW5ndGgiOiIxMTIiLCJpc2xvb3BiYWNrIjoiVHJ1ZSIsInZlciI6Imhhc2hlZHByb29mdG9rZW4iLCJzaXRlaWQiOiJPR0U0TVRkaE5EUXRaVFF5TlMwME1tRTRMVGhoTXpFdE1HWTJNV05rWmpReU1XTXciLCJzaWduaW5fc3RhdGUiOiJbXCJrbXNpXCJdIiwibmFtZWlkIjoiMCMuZnxtZW1iZXJzaGlwfGx1Y3BlcnJ1aUBhbHVtLnVzLmVzIiwibmlpIjoibWljcm9zb2Z0LnNoYXJlcG9pbnQiLCJpc3VzZXIiOiJ0cnVlIiwiY2FjaGVrZXkiOiIwaC5mfG1lbWJlcnNoaXB8MTAwMzIwMDAzZDA5MDAzN0BsaXZlLmNvbSIsInNlc3Npb25pZCI6ImQyZDc5YTJmLWE1MWMtNDIzMy05YTdhLWU3MjcwN2FjZDRjMyIsInR0IjoiMCIsInVzZVBlcnNpc3RlbnRDb29raWUiOiIzIiwiaXBhZGRyIjoiNS4xNTQuNy4xODUifQ.NE1wVWV3dXFwV1NHRCtUWFZaa0hEV1M2MkJmYzRaN0p3cEZDdCtKcHUvQT0&cTag=%22c%3A%7B8F5756CE-92C1-4722-814A-71AC5BE15F0D%7D%2C2%22&encodeFailures=1&width=811&height=332&srcWidth=811&srcHeight=332)
+
+Como podemos ver, todo el entorno de backend está desplegado en un contenedor de Docker.
+
+
+A continuación, se muestra la estructura de carpetas del código fuente de React: 
+```
+├── assets
+├── builds
+├── components
+├── MyDrawers
+└── views
+```
+- assets: En esta carpeta se almacenan todos los recursos estáticos que se utilizan en la app. Principalmente imágenes, logos e iconos. Está dividido en sub carpetas, una por cada sección que aparece en el menú de la App.
+
+- builds: Aquí se almacenan las aplicaciones ya empaquetadas para instalarlas en cualquier teléfono Android o iOS.
+
+- components: Aquí se almacenan componentes de React que son usados en la App.
+
+- MyDrawers: Almacena los componentes relacionados con el menú de la aplicación. Si se desea añadir una nueva sección al menú, se debe configurar aquí.
+
+- views: Aquí se recojen todas las vistas de la App.
 
 `// TODO`
 `Hablar de la API Rest`
