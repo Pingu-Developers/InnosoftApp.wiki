@@ -41,7 +41,7 @@ La tabla contiene la información de cada miembro del proyecto y el total de la 
 ### Integración con otros equipos
 No procede.
 
-## Resumen ejecutivo (800 palabras aproximadamente)
+## Resumen ejecutivo
 
 Este proyecto consiste en una aplicación móvil para iOS y Android donde los usuarios pueden acceder a toda la información relevante sobre las Jornadas Innosoft, obteniendo los datos de su página web (hecha con Wordpress). La app dispone de un menú lateral desplegable que consta de diversas secciones:
 
@@ -57,7 +57,7 @@ Este proyecto consiste en una aplicación móvil para iOS y Android donde los us
 
 - **Chat**: La aplicación también dispone de un chat, donde los usuarios solo necesitarán introducir un alias, sin necesidad de iniciar sesión. La finalidad de este chat es facilitar a los ponentes la comunicación con el público durante sus ponencias, pudiendo realizar consultas a los oyentes y fomentando el debate. Para llevar a cabo esta tarea, se ha elaborado un sistema de salas donde el usuario, tras introducir su alias, deberá insertar inmediatamente después un código (cedido por el ponente), para conectarse a la sala correspondiente. Además, se dispone de una sala general, donde los usuarios podrán comunicarse entre sí.
 
-### Descripción del sistema (1.500 palabras aproximadamente)
+### Descripción del sistema
 
 La aplicación de Innosoft tiene como finalidad enriquecer la experiencia de los asistentes a las Jornadas, facilitando su acceso a la información sobre las estas.
 
@@ -101,7 +101,7 @@ Las herramientas usadas en el proyecto y en que parte del desarrollo han afectad
 
 - Para el despliegue se ha utilizado [Docker](https://www.docker.com/products/docker-desktop) para la automatización de la infraestructura de la API y las bases de datos. En el caso de la aplicación móvil se ha hecho uso de las propias herramientas de Expo para realizar las builds de los distintos sistemas operativos.
 
-En el apartado especifico del [Entorno de desarrollo](https://github.com/Pingu-Developers/InnosoftApp/wiki/Documento-del-proyecto#entorno-de-desarrollo-800-palabras-aproximadamente) se explicará más específicamente su uso, versiones usadas y como instalarlas correctamente.
+En el apartado especifico del [Entorno de desarrollo](https://github.com/Pingu-Developers/InnosoftApp/wiki/Documento-del-proyecto#entorno-de-desarrollo) se explicará más específicamente su uso, versiones usadas y como instalarlas correctamente.
 
 En la gestión de un nuevo cambio se seguirán los siguientes pasos para el proceso:
 
@@ -122,7 +122,7 @@ En la gestión de un nuevo cambio se seguirán los siguientes pasos para el proc
 Todos los pasos se explicarán nuevamente en detalle, paso por paso, usando el ejemplo de la _Issue_: _["Los usuarios de IOS no pueden volver hacia atrás en la aplicación #32"](https://github.com/Pingu-Developers/InnosoftApp/issues/32)_ en el punto de [Ejercicio de propuesta de cambio](https://github.com/Pingu-Developers/InnosoftApp/wiki/Documento-del-proyecto#ejercicio-de-propuesta-de-cambio).
 
 
-### Entorno de desarrollo (800 palabras aproximadamente)
+### Entorno de desarrollo
  
 Nuestro proyecto ha consistido en el desarrollo de una aplicación móvil que se basa en la tecnología React Native. Junto a esto, también se ha desarrollado una API de apoyo, usando la herramienta OAS-Generator y el framework Express.js ,  de la cual se obtiene toda la información que se usa en la aplicación móvil, además de que hace uso de Sockets para permitir la comunicación en tiempo real entre personas que se encuentran en el chat. Es por lo cual que es necesario la instalación de las siguientes herramientas para que el proyecto funcione de manera correcta:
 
