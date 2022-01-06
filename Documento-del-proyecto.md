@@ -102,7 +102,45 @@ A continuación, se muestra la estructura de carpetas del código fuente de Reac
 Debe dar una visión general del proceso que ha seguido enlazándolo con las herramientas que ha utilizado. Ponga un ejemplo de un cambio que se proponga al sistema y cómo abordaría todo el ciclo hasta tener ese cambio en producción. Los detalles de cómo hacer el cambio vendrán en el apartado correspondiente. 
 
 ### Entorno de desarrollo (800 palabras aproximadamente)
-debe explicar cuál es el entorno de desarrollo que ha usado, cuáles son las versiones usadas y qué pasos hay que seguir para instalar tanto su sistema como los subsistemas relacionados para hacer funcionar el sistema al completo. Si se han usado distintos entornos de desarrollo por parte de distintos miembros del grupo, también debe referenciarlo aquí. 
+`debe explicar cuál es el entorno de desarrollo que ha usado, cuáles son las versiones usadas y qué pasos hay que seguir para instalar tanto su sistema como los subsistemas relacionados para hacer funcionar el sistema al completo. Si se han usado distintos entornos de desarrollo por parte de distintos miembros del grupo, también debe referenciarlo aquí.`
+ 
+Nuestro proyecto ha consistido en el desarrollo de una aplicación móvil que se basa en la tecnología React Native. Junto a esto, también se ha desarrollado una API de apoyo, usando la herramienta OAS-Generator y el framework Express.js ,  de la cual se obtiene toda la información que se usa en la aplicación móvil, además de que hace uso de Sockets para permitir la comunicación en tiempo real entre personas que se encuentran en el chat. Es por lo cual que es necesario la instalación de las siguientes herramientas para que el proyecto funcione de manera correcta:
+
+
+1. [Node.js](https://nodejs.org/es/download/). Se ha usado la versión 16.13.0. Es el entorno de tiempo de ejecución JavaScript que se ha usado para ejecutar el código desarrollado. 
+
+2. **React Native**. Se necesita la versión 0.64.3. Ha sido la librería JavaScript que se ha empleado para crear la aplicación compatible tanto en Android como iOS.
+
+3. **Expo**. Se ha usado la versión 44.0.0. Cuyo fin es permitirnos ejecutar localmente la aplicación para así divisar los cambios e implementaciones de manera más rápida y cómoda que se vayan realizando localmente.
+
+4. [Visual Studio Code](https://code.visualstudio.com/download). Se ha usado la versión 1.63.2. Se recomienda que para trabajar con el código de la aplicación se utilice este editor de código, dado que a partir de las extensiones que tiene, nos facilita la construcción del código. 
+
+5. [Docker](https://www.docker.com/products/docker-desktop). Se ha utilizado la versión 20.10.11. A través de Docker se nos permite automatizar el despliegue de aplicaciones creando contenedores, en nuestro proyecto se ha usado para poder desplegar mediante contenedores los servicios que ofrece la API (obtención de ponentes, noticias, eventos y comunicación en tiempo real en el chat) desarrollada, para poder hacer uso de los servicios de esta de manera local, aunque posteriormente se desplegó el propio Docker de la API en un servidor Azure que poseía un compañero.
+
+***
+Así que, definido el entorno de desarrollo necesario para nuestro proyecto, se realizará una guía para arrancar el proyecto.
+
+1. Una vez que se han instalado las versiones especificadas para cada herramienta, abrimos Visual Studio Code.
+   * Importamos el proyecto de la aplicación móvil mediante: `git clone https://github.com/Pingu-Developers/InnosoftApp.git`
+   * Ejecutamos el siguiente comando en la terminal de Visual: `npm install –legacy-peer-deps`
+
+2. En este paso tendremos dos opciones para desplegar la API o bien de manera local haciendo uso de un contenedor Docker **(2.1)** o bien hacer uso de la dirección del servidor Azure **(2.2)** en la cual se encuentra desplegado el mismo contenedor Docker.
+
+   2.1. Desplegar de manera local la API con Docker.
+    * Importamos la API usada mediante: `git clone https://github.com/Pingu-Developers/InnosoftAPI.git`
+    * Accedemos a la carpeta _/tests_ y ejecutamos el siguiente comando: `docker-compose -f Docker-compose-e2e.yaml up .`
+      Así creamos el contenedor Docker a partir del archivo docker-compse-e2e.yaml y ya tendremos desplegado el contenedor de manera local.
+    * Modificaremos el archivo .env del proyecto de la aplicación móvil así que cambiaremos el valor de las variables **_API_HOST_** y **_API_PORT_** por la IP de nuestro ordenador y por el puerto 5000 respectivamente.
+
+   2.2. El proyecto por defecto tiene especificado en el archivo .env la dirección y puerto del servidor Azure así que no será necesario realizar ninguna modificación.
+
+3. Descargamos la aplicación Expo Go en nuestro dispositivo móvil [ANDROID](https://play.google.com/store/apps/details?id=host.exp.exponent&hl=es&gl=US) o [iOS](https://apps.apple.com/es/app/expo-go/id982107779).
+
+4. Ahora procedemos a arrancar el proyecto mediante el comando `npm run start` y se nos abrirá una pestaña en el navegador en la cual se muestra un 
+   código QR, que escanearemos con la cámara de nuestro móvil y posteriormente se abrirá la aplicación en el dispositvo.
+
+5. En este punto ya tendremos todo lo necesario para trabajar en nuestro proyecto y observar los cambios que realicemos en el código directamente en 
+   nuestro dispositivo.
 
 ### Ejercicio de propuesta de cambio
 se presentará un ejercicio con una propuesta concreta de cambio en la que a partir de un cambio que se requiera, se expliquen paso por paso (incluyendo comandos y uso de herramientas) lo que hay que hacer para realizar dicho cambio. Debe ser un ejercicio ilustrativo de todo el proceso de evolución y gestión de la configuración del proyecto. 
