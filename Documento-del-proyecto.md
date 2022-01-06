@@ -217,7 +217,7 @@ Si la issue requiriese de la creación de tests, deberán de crearse de forma pr
 
 `npm test`
 
-![testingfeature](https://lh4.googleusercontent.com/MLigL03hlc5QeJURNoPjeaVXNf_u0n1aXQK1WIgja78dQMrU7F4nB4R_zalZLMlfZXRl-0J7w4X_6WZ_bMDo=w1920-h937)
+![testingfeature](https://lh3.googleusercontent.com/CKoHtAeondDdU_wAS9LTGEFnAhO2DuMtPAHrU1KohRBDrOT7DKg1f2NW1Q6RcwkwluaMneTxkgzzKRv8FTig=w1920-h937)
 
 Finalmente, tras la realización de todo lo anterior, mediante la terminal subiremos los archivos al staging, los comitearemos y subiremos a la rama que creamos antes:
 
