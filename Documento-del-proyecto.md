@@ -254,7 +254,7 @@ Además para ello también será necesario utilizar la APP “ExpoGo” en el m�
 
 Si la issue requiriese de la creación de tests, deberán de crearse de forma previa a la subida a la rama para poder comprobar y solventar cualquier error no tratado o fallo que se haya podido producir. Se introducirá el siguiente comando en la terminal para correr todos los tests:
 
-`npm test`
+`npm run test:unit`
 
 ![testingfeature](https://raw.githubusercontent.com/Pingu-Developers/EGCImagesProject/main/propuestaDeCambio/5FeatureTesting.png)
 
