@@ -26,10 +26,10 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
 [Atienza Carretero, Carlos](https://github.com/carlosatyca) | 46 | XX | YY | 5 | 7 | Creación de la sección de Inicio y Ponentes de la APP móvil.
 [Galera Barrera, Tomás](https://github.com/tomgalbar) | 46 | XX | YY | 10 | 4 | Creación de la Sección de Sobre nosotros de la APP móvil.
-[Pérez Ruiz, Lucas](https://github.com/lucasperezweb) | 46 | XX | YY | 4 | 3 | Creación del backend de la sección del Chat y el menú desplegable de la APP.
-[Rondán Domínguez, Borja](https://github.com/borjar20) | 47 | XX | YY | 4 | 5 | Creación de la Sección de Noticias y un socket para el Chat de la APP.
+[Pérez Ruiz, Lucas](https://github.com/lucasperezweb) | 46 | XX | YY | 5 | 3 | Creación del backend de la sección del Chat y el menú desplegable de la APP.
+[Rondán Domínguez, Borja](https://github.com/borjar20) | 47 | XX | YY | 5 | 5 | Creación de la Sección de Noticias y un socket para el Chat de la APP.
 [Santisteban Corchos, Alejandro](https://github.com/alesancor1) | 49 | XX | YY | 72 | 11 | Creación de la API y de la sección Programa de la APP. 
-**TOTAL** | 234 | tXX | tYY | tZZ | 28 | =====================================
+**TOTAL** | 234 | tXX | tYY | 97 | 28 | =====================================
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma: 
   * Commits: solo contar los commits hechos por miembros del equipo, no lo commits previos
