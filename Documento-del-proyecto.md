@@ -77,14 +77,11 @@ Como podemos ver, todo el entorno de backend está desplegado en un contenedor d
 A continuación, se muestra la estructura de carpetas del código fuente de React: 
 ```
 ├── assets
-├── builds
 ├── components
 ├── MyDrawers
 └── views
 ```
 - assets: En esta carpeta se almacenan todos los recursos estáticos que se utilizan en la app. Principalmente imágenes, logos e iconos. Está dividido en sub carpetas, una por cada sección que aparece en el menú de la App.
-
-- builds: Aquí se almacenan las aplicaciones ya empaquetadas para instalarlas en cualquier teléfono Android o iOS.
 
 - components: Aquí se almacenan componentes de React que son usados en la App.
 
@@ -200,7 +197,7 @@ volumes:
 ```
 
 
-  * Una vez tenemos el siguiente fichero ejecutamos `docker-compose up` para crear y ejecutar los contenedores. Así creamos los contenedores Docker a partir del archivo docker-compose.yaml dado y se tendrá  desplegado el contenedor de manera local.
+  * Una vez tenemos el siguiente fichero ejecutamos `docker-compose up` para crear y ejecutar los contenedores. Así creamos los contenedores Docker a partir del archivo docker-compose.yaml dado y se tendrá  desplegado el contenedor de manera local. Más información sobre el despliegue de la API puede encontrarse en la [documentación](https://github.com/Pingu-Developers/InnosoftAPI#-deployment)
   * Ejecutado los contenedores si queremos tener la base de datos poblada, se debe importar la base datos que se encuentra en el proyecto de la [API](https://github.com/Pingu-Developers/InnosoftAPI/tree/develop/tests/dbdata) a través del phpMyAdmin.
   * Modificaremos el archivo .env del proyecto de la aplicación móvil así que cambiaremos el valor de las variables **_API_HOST_** y **_API_PORT_** por la IP de nuestro ordenador y por el puerto 5000 respectivamente. También deberemos asegurarnos de crear una variable denominada **_SOCKET_PORT_** y que tome el valor 5001.
 
