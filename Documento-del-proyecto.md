@@ -31,10 +31,13 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 
 **NOTA**: Se han contado las líneas de código de forma aproximada, ya que al trabajar con node e instalar dependencias se crean muchas líneas extras en los archivos package.json y package-lock.json. Por tanto, se han contado únicamente las líneas creadas por nosotros mismos descartando posibles duplicaciones o líneas generadas al instalar dependencias al proyecto.
 Se pueden consultar las evidencias de las líneas de código, así como de los commits y los tests a través del apartado insights del repositorio de github:
+
 [InnosoftAPP Contributors](https://github.com/Pingu-Developers/InnosoftApp/graphs/contributors)
+
 [InnosoftAPI Contributors](https://github.com/Pingu-Developers/InnosoftAPI/graphs/contributors)
 
 Adicionalmente, se pueden ver el total de issues creadas en el siguiente enlace:
+
 [Innosoft Issues](https://github.com/orgs/Pingu-Developers/projects/2)
 
 ### Integración con otros equipos
