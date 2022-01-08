@@ -20,23 +20,22 @@
 
 ### Indicadores del proyecto
 
-(_debe dejar enlaces a evidencias que permitan de una forma sencilla analizar estos indicadores, con gráficas y/o con enlaces_)
-
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
-[Atienza Carretero, Carlos](https://github.com/carlosatyca) | 46 | XX | YY | 5 | 7 | Creación de la sección de Inicio y Ponentes de la APP móvil.
-[Galera Barrera, Tomás](https://github.com/tomgalbar) | 46 | XX | YY | 10 | 4 | Creación de la Sección de Sobre nosotros de la APP móvil.
-[Pérez Ruiz, Lucas](https://github.com/lucasperezweb) | 46 | XX | YY | 5 | 3 | Creación del backend de la sección del Chat y el menú desplegable de la APP.
-[Rondán Domínguez, Borja](https://github.com/borjar20) | 47 | XX | YY | 5 | 5 | Creación de la Sección de Noticias y un socket para el Chat de la APP.
-[Santisteban Corchos, Alejandro](https://github.com/alesancor1) | 49 | XX | YY | 72 | 11 | Creación de la API y de la sección Programa de la APP. 
-**TOTAL** | 234 | tXX | tYY | 97 | 28 | =====================================
+[Atienza Carretero, Carlos](https://github.com/carlosatyca) | 46 | 9 | 1264 | 5 | 7 | Creación de la sección de Inicio y Ponentes de la APP móvil.
+[Galera Barrera, Tomás](https://github.com/tomgalbar) | 46 | 10 | 1273 | 10 | 4 | Creación de la Sección de Sobre nosotros de la APP móvil.
+[Pérez Ruiz, Lucas](https://github.com/lucasperezweb) | 46 | 5 | 715 | 5 | 3 | Creación del backend de la sección del Chat y el menú desplegable de la APP.
+[Rondán Domínguez, Borja](https://github.com/borjar20) | 47 | 18 | 1281 | 5 | 5 | Creación de la Sección de Noticias y un socket para el Chat de la APP.
+[Santisteban Corchos, Alejandro](https://github.com/alesancor1) | 49 | 91 | 2671 | 72 | 11 | Creación de la API y de la sección Programa de la APP. 
+**TOTAL** | 234 | 133 | 6934 | 97 | 28 | =====================================
 
-La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma: 
-  * Commits: solo contar los commits hechos por miembros del equipo, no lo commits previos
-  * LoC (líneas de código): solo contar las líneas producidas por el equipo y no las que ya existían o las que se producen al incluir código de terceros
-  * Test: solo contar los test realizados por el equipo nuevos
-  * Issues: solo contar las issues gestionadas dentro del proyecto y que hayan sido gestionadas por el equipo
-  * Incremento: principal incremento funcional del que se ha hecho cargo el miembro del proyecto
+**NOTA**: Se han contado las líneas de código de forma aproximada, ya que al trabajar con node e instalar dependencias se crean muchas líneas extras en los archivos package.json y package-lock.json. Por tanto, se han contado únicamente las líneas creadas por nosotros mismos descartando posibles duplicaciones o líneas generadas al instalar dependencias al proyecto.
+Se pueden consultar las evidencias de las líneas de código, así como de los commits y los tests a través del apartado insights del repositorio de github:
+[InnosoftAPP Contributors](https://github.com/Pingu-Developers/InnosoftApp/graphs/contributors)
+[InnosoftAPI Contributors](https://github.com/Pingu-Developers/InnosoftAPI/graphs/contributors)
+
+Adicionalmente, se pueden ver el total de issues creadas en el siguiente enlace:
+[Innosoft Issues](https://github.com/orgs/Pingu-Developers/projects/2)
 
 ### Integración con otros equipos
 No procede.
